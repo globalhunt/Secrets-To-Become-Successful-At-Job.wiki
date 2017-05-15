@@ -1,0 +1,14 @@
+![](https://www.techprevue.com/wp-content/uploads/2015/02/become-successful-freelancer-700x467.jpg)
+
+At workplace, everyone wants to be successful. After all, in today’s competition level everyone wants to grow in a great way. Being successful is really a talent and you need to remain consistent in your performance so that everyone appreciate your talent. When you get through the job, it is very important for you to maintain your performance at work front to get into the good books of the top management levels. [Global placements](http://www.globalhunt.in/industry-practices.html) agencies help you get through the job, but the real success depends on your talent and smartness at work.
+
+Here are some secrets to become successful at work:
+
+1. At the start of the financial year, you manager will set some goals. On the basis of those goals, you will be judged at the end of the year. So, it shows that your manager relies on you and based on your performance you will either become successful or you have to try hard luck in the coming next year.
+2. When your goal is defined, you need to judge yourself first and understand where you lack behind. You can also do a SWOT analysis on yourself and this will help you understand where are you standing with your goal and performance.
+3. After you analyze your weak points, you need to show interest to work on those weak points. So that you can convert your weak points to strength and achieve your goal in a positive way.
+4. You need to keep your focus on the goal and this should not disappoint you rather you should stay determined in your work that will actually fetch you more targets. Always remember that achievement of small target will help you achieve big targets. 
+5. Though hard work is important, but you need to have that smart work attitude in you. This will impress your senior management and will help you to become successful. So, you should always find different ways to make your work smart.
+6. Believe in yourself is the ultimate “manta” that will lead to you towards success. You need to have positive attitude in your performance, handle pressure and make your own path towards the good and successful career. It is really a good way to stay concentrate at work and you can definitely achieve all your goals in a positive way. So, you should choose a a fair path to become successful at work and no one can stop you to achieve your target.
+
+These six pointers will help you to get a direction towards your work and you will get positive response from the seniors. So, if you really want to rule the world, then you need to have that patience in you to lead towards a successful journey of your career.
